@@ -1,0 +1,20 @@
+# Dependências do pipeline
+# Instala com: pip install -r requirements.txt
+
+# Google Drive API (download_drive.py, init_estado.py)
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.0.0
+
+# Progress bars (downloads grandes)
+tqdm>=4.65.0
+
+# Opcional: fallback de Whisper local, caso a API esteja fora.
+# Pesado (depende de torch). Descomenta só se for usar.
+# openai-whisper>=20231117
+
+# NOTA: a transcrição default usa a skill `watch-video` do Claude Code
+# (em ~/.claude/skills/watch-video/scripts/whisper.py), que NÃO está
+# no PyPI. O wrapper scripts/transcrever.py faz `import whisper as wv`
+# apontando pra essa skill. Se você não usa Claude Code, o pipeline
+# de transcrição precisa ser substituído por uma chamada direta à API
+# da Groq (whisper-large-v3) ou OpenAI (whisper-1).

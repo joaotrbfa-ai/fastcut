@@ -1,0 +1,53 @@
+# Credenciais OAuth — NUNCA commitar
+credentials.json
+token.json
+
+# Configuração local do usuário (CLAUDE.md original, com referências internas)
+CLAUDE.local.md
+*.local.md
+
+# Conteúdo dos vídeos (do usuário) — não vai pro repositório
+aulas-brutas/**
+!aulas-brutas/.gitkeep
+
+# Transcrições derivadas (regeráveis) — incluindo subpastas de nicho
+transcricoes/**
+!transcricoes/.gitkeep
+
+# Análises de cortes (derivadas do conteúdo do usuário) — incluindo subpastas de nicho
+cortes-sugeridos/**
+!cortes-sugeridos/.gitkeep
+
+# Cortes finais (pesados, gerados localmente)
+cortes-prontos/
+
+# Estado e logs do batch (contêm IDs de Drive, slugs de aula, resumos)
+batch/estado.json
+batch/log.txt
+batch/*.log
+batch/SUMARIO.md
+batch/resumo-*.txt
+batch/reprocessar-*.md
+
+# Correções específicas das aulas processadas
+scripts/correcoes.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.venv/
+*.egg-info/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Outputs do ffmpeg
+*.log
